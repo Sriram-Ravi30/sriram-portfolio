@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+@media only screen and (max-width: 767px){
+  .overlay__cta-container .btn--over-image{
+    padding: 0px 10px;
+    font-size: 12px;
+  }
+
+  .banner-container .banner-section .overlay{
+    padding: 0% 5%;
+    margin-top: 10px;
+  }
+
+  .banner-container .banner-section .overlay .overlay__inner{
+    width: 50%;
+  }
+
+  .banner-section .section-banner .overlay__subheading.title.small-title{
+    font-size: 8px;
+  }
+
+  .section-banner .overlay__subheading.title.small-title{
+    font-size: 8px !important;
+  }
+
+  .overlay__text p {
+    width: 75%;
+    margin: 5px 0px;
+  }
+
+  .slick-track .slide-1 .overlay__text p, .slick-track .slide-3 .overlay__text p, 
+  .slick-track .slide-6 .overlay__text p{
+    float: right;
+    width: 85%;
+  }
+
+  .banner-section h2.overlay__heading.large-title {
+    font-size: 12px !important;
+    margin-bottom: 0px !important;
+  }
+}
